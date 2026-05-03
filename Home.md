@@ -1,4 +1,4 @@
-# 🌤️ Welcome to the Simple Weather App Wiki!
+# Welcome to the Simple Weather App Wiki!
 
 Simple Weather App – Android App for Real-Time Weather Forecasts and Alerts
 
