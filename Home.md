@@ -10,6 +10,7 @@ Simple Weather App – Android App for Real-Time Weather Forecasts and Alerts
 - [[API-Setup]]
 - [[Permissions]]
 - [[Roadmap]]
+- [[App Outline]]
 
 ## About
 Simple Weather App is a clean, user-friendly Android mobile application 
