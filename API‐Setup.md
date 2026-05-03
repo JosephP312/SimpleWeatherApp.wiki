@@ -19,4 +19,4 @@ and weather icons.
 1. Log in to your account
 2. Click your username in the top right
 3. Click **"My API Keys"**
-4. Copy the default key shown — it looks like:
+4. Copy the default key shown — it looks like: a1b7c3d9e5f6g7h8i2j0k1l2m3n4o5p4
